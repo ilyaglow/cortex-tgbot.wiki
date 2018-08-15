@@ -1,10 +1,11 @@
 # Configuration
 
-By now cortexbot is configured using three environment variables:
+Cortexbot is configured using three environment variables:
 
 * `CORTEX_BOT_PASSWORD` defines the password that you would like to use to access cortexbot
 * `CORTEX_LOCATION` is the actual url for your Cortex instance
 * `TGBOT_API_TOKEN` that you can obtain from [BotFather](https://core.telegram.org/bots#6-botfather)
+* `CORTEX_TIMEOUT` defines timeout duration for Cortex job in a [Go's duration string format](https://golang.org/pkg/time/#ParseDuration) 
 
 If you want to give few users access to cortexbot _initially_ without a password you can create a boltdb storage file - just place their telegram usernames as a keys with any value to `users` bucket.
 
