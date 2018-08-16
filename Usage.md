@@ -7,10 +7,6 @@ Cortexbot is configured using three environment variables:
 * `TGBOT_API_TOKEN` that you can obtain from [BotFather](https://core.telegram.org/bots#6-botfather)
 * `CORTEX_TIMEOUT` defines timeout duration for Cortex job in a [Go's duration string format](https://golang.org/pkg/time/#ParseDuration). Defaults to 5 minutes.
 
-If you want to give few users access to cortexbot _initially_ without a password you can create a boltdb storage file - just place their telegram usernames as a keys with any value to `users` bucket.
-
-You can easily mount this storage file to a docker version too!
-
 # Ways to start bot
 
 ## Prebuilt binary
