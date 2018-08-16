@@ -3,7 +3,7 @@
 Cortexbot is configured using three environment variables:
 
 * `CORTEX_BOT_PASSWORD` defines the password that you would like to use to access cortexbot
-* `CORTEX_LOCATION` is the actual url for your Cortex instance
+* `CORTEX_LOCATION` is the actual url of your Cortex instance
 * `TGBOT_API_TOKEN` that you can obtain from [BotFather](https://core.telegram.org/bots#6-botfather)
 * `CORTEX_TIMEOUT` defines timeout duration for Cortex job in a [Go's duration string format](https://golang.org/pkg/time/#ParseDuration). Defaults to 5 minutes.
 
